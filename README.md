@@ -9,4 +9,4 @@
 3. Выбери разрешение и папку для сохранения.
 4. Перетащи одно или несколько видео в окно. Конвертация начнётся автоматически, файлы будут обработаны по очереди.
 
-[Скачать для Windows x64]([ВСТАВЬ_ССЫЛКУ_СЮДА](https://github.com/mayzeess/video-converter/releases/download/v-1.0/Nokia206Converter-v1.0.0-Windows-x64.zip))
+[Скачать для Windows x64](https://github.com/mayzeess/video-converter/releases/download/v-1.0/Nokia206Converter-v1.0.0-Windows-x64.zip)
