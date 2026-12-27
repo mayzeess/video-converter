@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/app">
+        <file>logo.png</file>
+        <file>icon-256.png</file>
+        <file>dark.qss</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,12 @@
+build/
+build-*/
+cmake-build-*/
+*.user
+*.user.*
+.qtcreator/
+
+*.zip
+sample/
+
+tools/
+third_party/
